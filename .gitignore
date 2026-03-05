@@ -1,0 +1,115 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+.venv
+
+# Testing
+.pytest_cache/
+.hypothesis/
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+.vercel
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation artifacts (keep source docs)
+TASK_*.md
+OLLAMA_*.md
+GEMINI_*.md
+GROQ_*.md
+FREE_TIER_*.md
+ENHANCEMENTS_*.md
+SECURITY_ENHANCEMENTS.md
+LOCAL_PROVIDER_*.md
+MANUAL_TESTING_*.md
+PRODUCTION_READINESS_REPORT.md
+
+# Test scripts (keep in repo but mark as generated)
+manual_test.sh
+test_compression_workflow.sh
+verify_production_ready.sh
+test_ollama_*.sh
+test_ollama_*.py
+test_local_provider.py
+test_ollama_connection.py
+fix_ollama_model.sh
+verify_ollama_setup.sh
+setup_ollama_service.sh
+
+# Kiro specs (keep these)
+# .kiro/
+
+# API Keys (CRITICAL - never commit)
+**/api_key*
+**/API_KEY*
+**/*secret*
+**/*SECRET*
