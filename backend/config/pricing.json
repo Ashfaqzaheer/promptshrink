@@ -1,0 +1,68 @@
+{
+  "openai": {
+    "gpt-4": {
+      "input_cost_per_1k_tokens": 0.03,
+      "output_cost_per_1k_tokens": 0.06
+    },
+    "gpt-4-turbo": {
+      "input_cost_per_1k_tokens": 0.01,
+      "output_cost_per_1k_tokens": 0.03
+    },
+    "gpt-3.5-turbo": {
+      "input_cost_per_1k_tokens": 0.0015,
+      "output_cost_per_1k_tokens": 0.002
+    }
+  },
+  "anthropic": {
+    "claude-3-opus": {
+      "input_cost_per_1k_tokens": 0.015,
+      "output_cost_per_1k_tokens": 0.075
+    },
+    "claude-3-sonnet": {
+      "input_cost_per_1k_tokens": 0.003,
+      "output_cost_per_1k_tokens": 0.015
+    },
+    "claude-3-haiku": {
+      "input_cost_per_1k_tokens": 0.00025,
+      "output_cost_per_1k_tokens": 0.00125
+    }
+  },
+  "gemini": {
+    "gemini-1.5-pro": {
+      "input_cost_per_1k_tokens": 0.00125,
+      "output_cost_per_1k_tokens": 0.01
+    },
+    "gemini-1.5-flash": {
+      "input_cost_per_1k_tokens": 0.0001,
+      "output_cost_per_1k_tokens": 0.0004
+    },
+    "gemini-pro": {
+      "input_cost_per_1k_tokens": 0.0005,
+      "output_cost_per_1k_tokens": 0.0015
+    }
+  },
+  "groq": {
+    "llama-3.3-70b-versatile": {
+      "input_cost_per_1k_tokens": 0.00059,
+      "output_cost_per_1k_tokens": 0.00079
+    },
+    "llama-3.1-8b-instant": {
+      "input_cost_per_1k_tokens": 0.00005,
+      "output_cost_per_1k_tokens": 0.00008
+    },
+    "openai/gpt-oss-120b": {
+      "input_cost_per_1k_tokens": 0.00015,
+      "output_cost_per_1k_tokens": 0.0006
+    },
+    "openai/gpt-oss-20b": {
+      "input_cost_per_1k_tokens": 0.000075,
+      "output_cost_per_1k_tokens": 0.0003
+    }
+  },
+  "local": {
+    "default": {
+      "input_cost_per_1k_tokens": 0.0,
+      "output_cost_per_1k_tokens": 0.0
+    }
+  }
+}
