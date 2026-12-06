@@ -1,0 +1,5 @@
+# Integration Test Dependencies
+# Install with: pip install -r tests/requirements.txt
+
+pytest>=7.4.0
+requests>=2.31.0

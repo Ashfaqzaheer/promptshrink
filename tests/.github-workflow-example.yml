@@ -1,0 +1,53 @@
+# Example GitHub Actions workflow for Docker Compose integration tests
+# Copy this to .github/workflows/integration-tests.yml to enable CI/CD
+
+name: Docker Compose Integration Tests
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  integration-tests:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+    
+    - name: Install test dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r tests/requirements.txt
+    
+    - name: Check Docker Compose version
+      run: docker-compose --version
+    
+    - name: Create .env file
+      run: |
+        cp .env.example .env
+    
+    - name: Run integration tests
+      run: |
+        pytest tests/test_docker_compose_integration.py -v --tb=short
+      timeout-minutes: 10
+    
+    - name: Show service logs on failure
+      if: failure()
+      run: |
+        echo "=== Backend Logs ==="
+        docker-compose logs backend || true
+        echo "=== Frontend Logs ==="
+        docker-compose logs frontend || true
+    
+    - name: Clean up
+      if: always()
+      run: |
+        docker-compose down -v
